@@ -4,5 +4,5 @@ We'll be adding nonlinear style content such as FAQs, tutorials and other inform
 
 ## Content
 
-[[Tutorials]]
-[[Known Issues]]
+* [[Tutorials]]
+* [[Known Issues]]
