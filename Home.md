@@ -1,6 +1,6 @@
 Welcome to the RuntimeCompiledCPlusPlus wiki!
 
-We'll be adding nonlinear style content such as FAQs, tutorials and other information here as we can, and retain the blog at <http://runtimecompiledcplusplus.blogspot.com/> for status updates and general... well blogging I suppose.
+We'll be adding structured content such as FAQs and tutorials here. You can also follow the blog at <http://runtimecompiledcplusplus.blogspot.com/> for status updates, announcements and general... well blogging I suppose.
 
 ## Content
 
