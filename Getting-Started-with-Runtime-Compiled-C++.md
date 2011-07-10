@@ -27,4 +27,6 @@ debug output to VS.
 
 If you can't find this line in the code then we've potentially updated
 the codebase - and hopefully should have updated tutorials you can
-find to go with it! 
+find to go with it!
+
+The first time anything is compiled after application start up, we need to compile several framework files. Once this is done the object files can be used for future compilations, so you'll find that after the first change future changes are faster.
