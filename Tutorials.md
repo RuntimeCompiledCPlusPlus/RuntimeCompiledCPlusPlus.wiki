@@ -1,7 +1,6 @@
 # Tutorials
 # Preconditions to all tutorials
-* The **Aurora.sln** project is open in **VisualStudio**.
-* The **Pulse** simulation is running. 
+* Follow the installation instructions in [[Getting started with Runtime Compiled C plus plus]]. Use example **SimpleTest**: the **Pulse** simulation is running. 
 * If possible, display **VisualStudio** and **Pulse** side by side.
 
 ***
