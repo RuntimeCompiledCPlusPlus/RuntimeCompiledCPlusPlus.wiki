@@ -6,26 +6,22 @@
 
 ***
 # Tutorial01: First steps
-An introduction to **Runtime-Compiled C++**, this tutorial enables you to replicate the actions performed in the [First Steps]
-
-(http://vimeo.com/26224634) video.
+An introduction to **Runtime-Compiled C++**, this tutorial enables you to replicate the actions performed in the [First Steps](http://vimeo.com/26224634) video.
 ## Objective
 Use **Runtime-Compiled C++** to change the colour of objects whilst the **Pulse** simulation is running.
 ## Steps
 * In **Pulse**, click on the screen to start the simulation  
-   **=>** Rotating red objects (blood cells) are displayed
+ **=>** Rotating red objects (blood cells) are displayed
 * In **VisualStudio** open **GameObject.cpp**
 * Search for keyword: _[Tutorial01]_
 * Uncomment _m_pRenMesh->SetColor( AUColor(1,1,1) );_  
    (i.e. delete _//_ at the start of the code line)
 * Save **GameObject.cpp**  
-   **=>** In **Pulse**, the objects’ colour has changed to white.
+ **=>** In **Pulse**, the objects’ colour has changed to white.
 
 ***
 # Tutorial02: Crash Protection
-Introducing **Runtime-Compiled C++** crash protection, this tutorial enables you to replicate the actions performed the [Crash 
-
-Protection](http://vimeo.com/28445062) video.
+Introducing **Runtime-Compiled C++** crash protection, this tutorial enables you to replicate the actions performed the [Crash Protection](http://vimeo.com/28445062) video.
 ## Objective
 Experience how **Runtime-Compiled C++** manages an unhandled exception.
 ## Steps
@@ -35,23 +31,21 @@ Experience how **Runtime-Compiled C++** manages an unhandled exception.
 * Search for keyword: _[Tutorial02]_
 * Break the code: replace _m_pBehavior_ with _NULL_
 * Save GameObject.cpp  
-   **=>** In **VisualStudio**, an unhandled exception message is displayed  
-   **=>** **Pulse** is frozen
+ **=>** In **VisualStudio**, an unhandled exception message is displayed  
+ **=>** **Pulse** is frozen
 * In **VisualStudio**, click _Continue_  
-   **=>** In **Pulse**, the beacon icon shows an exclamation mark on a red background
+ **=>** In **Pulse**, the beacon icon shows an exclamation mark on a red background
 * In **Pulse**, click the beacon icon  
-   **=>** The **Event Log** window opens, stating that an exception has been caught
+ **=>** The **Event Log** window opens, stating that an exception has been caught
 * Close the **Event Log**
 * In **VisualStudio**, fix the code: replace _NULL_ with _m_pBehavior_
 * Save **GameObject.cpp**  
-   **=>** **Pulse** resumes its original behavior: rotating blood cells are displayed  
-   **=>** the beacon icon no longer shows an exclamation mark.
+ **=>** **Pulse** resumes its original behavior: rotating blood cells are displayed  
+ **=>** the beacon icon no longer shows an exclamation mark.
 
 ***
 # Tutorial03: Include File Tracking
-**Runtime-Compiled C++** handles changes to Include Files. This tutorial enables you to replicate the actions performed the [Include File 
-
-Tracking](http://vimeo.com/44275176) video.
+**Runtime-Compiled C++** handles changes to Include Files. This tutorial enables you to replicate the actions performed the [Include File Tracking](http://vimeo.com/44275176) video.
 ## Objective
 Set up **Runtime-Compiled C++** to automatically handle include files. Change the behaviour of the objects (red cells) whilst the 
 
@@ -81,9 +75,9 @@ Set up **Runtime-Compiled C++** to automatically handle include files. Change th
 * Uncomment the two lines _m_pPerception->GetPerceived..._ and _m_pPerception->AddPerceived_  
    (i.e. add _//_ in front of _/* Demo_)
 * Save **Behavior_RBC_Base.h**  
-   **=>** In **Pulse*, the red cells move away from the enemy (green).  
+ **=>** In **Pulse*, the red cells move away from the enemy (green).  
    (Click New Game again if the game ended)
 * In **Pulse**, click the beacon icon  
-   **=>** The **Event Log** window opens
+ **=>** The **Event Log** window opens
 * In the **Event Log**, scroll up  
-   **=>** The cpp source files which include the modified headers were recompiled, and are therefore listed in the **Event Log**.
+ **=>** The cpp source files which include the modified headers were recompiled, and are therefore listed in the **Event Log**.
