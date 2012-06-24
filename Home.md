@@ -4,6 +4,6 @@ The technique is aimed at games development but could be useful in any industry 
 See our [blog](http://runtimecompiledcplusplus.blogspot.com/), or visit the [Google discussion group](http://groups.google.com/group/runtimecompiledcplusplus).
 
 ## Content
-* [[Getting Started with Runtime Compiled C++]]
+* [[Getting Started with Runtime Compiled C plus plus]]
 * [[Tutorials]]
 * [[Known Issues]]
