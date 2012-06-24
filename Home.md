@@ -6,4 +6,5 @@ See our [blog](http://runtimecompiledcplusplus.blogspot.com/), or visit the [Goo
 ## Content
 * [[Getting Started with Runtime Compiled C plus plus]]
 * [[Tutorials]]
+* [[Integrating to your own codebase]]
 * [[Known Issues]]
