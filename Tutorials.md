@@ -1,4 +1,4 @@
-
+ 
 # Preconditions to all tutorials
 * The Aurora.sln project is open in VisualStudio.
 * The Pulse simulation is running. 
