@@ -47,9 +47,7 @@ Experience how **Runtime-Compiled C++** manages an unhandled exception.
 # Tutorial03: Include File Tracking
 **Runtime-Compiled C++** handles changes to Include Files. This tutorial enables you to replicate the actions performed the [Include File Tracking](http://vimeo.com/44275176) video.
 ## Objective
-Set up **Runtime-Compiled C++** to automatically handle include files. Change the behaviour of the objects (red cells) whilst the 
-
-**Pulse** game is running.
+Set up **Runtime-Compiled C++** to automatically handle include files. Change the behaviour of the objects (red cells) whilst the **Pulse** game is running.
 ## Steps
 * In **Pulse**, click on the button with a cog symbol, in the upper left-hand corner
 * Click _New Game_
