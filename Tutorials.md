@@ -15,7 +15,7 @@ Use **Runtime-Compiled C++** to change the colour of objects whilst the **Pulse*
 * In **VisualStudio** open **GameObject.cpp**
 * Search for keyword: _[Tutorial01]_
 * Uncomment _m_pRenMesh->SetColor( AUColor(1,1,1) );_  
-   (i.e. delete “//” at the start of the code line)
+   (i.e. delete _//_ at the start of the code line)
 * Save **GameObject.cpp**  
  => In **Pulse**, the objects’ colour has changed to white.
 
@@ -54,24 +54,24 @@ Set up **Runtime-Compiled C++** to automatically handle include files. Change th
 * In **VisualStudio** open **BB_Individual_RBC.h**
 * Search for keyword: _[Tutorial03]_
 * Uncomment _SERIALIZE(visible_dangerous);_  
-   (i.e. delete “//” at the start of the code line)
+   (i.e. delete _//_ at the start of the code line)
 * Uncomment _AUDynArray<ObjectId> visible_dangerous;_  
-  (i.e. delete “//” at the start of the code line)
+  (i.e. delete _//_ at the start of the code line)
 * Save **BB_Individual_RBC.h**
 * Open **Behavior_RBC_Evade.cpp**
 * Search for keyword: _[Tutorial03]_
 * Uncomment the class _Behavior_RBC_Evade_  
-   (i.e. add “//” in front of /* Demo)
+   (i.e. add _//_ in front of _/* Demo_)
 * Save **Behavior_RBC_Evade.cpp**
 * Open **BehaviorTree_RBC.cpp**
 * Search for keyword: [Tutorial03]
 * Uncomment the block _else if..._  
-   (i.e. add “//” in front of /* Demo)
+   (i.e. add _//_ in front of _/* Demo_)
 * Save **BehaviorTree_RBC.cpp**
 * Open **Behavior_RBC_Base.h**
 * Search for keyword: _[Tutorial03]_
 * Uncomment the two lines _m_pPerception->GetPerceived..._ and _m_pPerception->AddPerceived_  
-   (i.e. add “//” in front of /* Demo)
+   (i.e. add _//_ in front of _/* Demo_)
 * Save **Behavior_RBC_Base.h**  
  => In **Pulse*, the red cells move away from the enemy (green).  
    (Click New Game again if the game ended)
