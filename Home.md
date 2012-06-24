@@ -4,6 +4,6 @@ See our [blog](http://runtimecompiledcplusplus.blogspot.com/), or visit the [Goo
 
 
 ## Content
-
+* [[Getting Started with Runtime Compiled C++]]
 * [[Tutorials]]
 * [[Known Issues]]
