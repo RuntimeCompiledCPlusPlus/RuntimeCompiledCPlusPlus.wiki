@@ -3,7 +3,7 @@ Runtime-Compiled C++ enables you to reliably make major changes to your C++ code
 For more information, see our [blog](http://runtimecompiledcplusplus.blogspot.com/) and visit the [Google discussion group](http://groups.google.com/group/runtimecompiledcplusplus).
 
 ## Content
-* [[Getting Started with Runtime Compiled C plus plus]]
+* [[Getting Started with Runtime Compiled C Plus Plus]]
 * [[Tutorials]]
 * [[Integrating to your own codebase]]
 * [[Known Issues]]
