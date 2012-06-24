@@ -1,6 +1,6 @@
 # Tutorials
 # Preconditions to all tutorials
-* Follow the installation instructions in [[Getting started with Runtime Compiled C plus plus]]. Use example **SimpleTest**: the **Pulse** simulation is running. 
+* Follow the installation instructions in [[Getting started with Runtime Compiled C Plus Plus]]. Use example **SimpleTest**: the **Pulse** simulation is running. 
 * If possible, display **VisualStudio** and **Pulse** side by side.
 
 ***
