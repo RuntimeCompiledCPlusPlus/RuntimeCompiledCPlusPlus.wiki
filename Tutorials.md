@@ -75,7 +75,7 @@ Set up **Runtime-Compiled C++** to automatically handle include files. Change th
 * Save **Behavior_RBC_Base.h**  
  => In **Pulse*, the red cells move away from the enemy (green).  
    (Click New Game again if the game ended)
-* In **Pulse**, click the beacon icon
-* The **Event Log** window opens
+* In **Pulse**, click the beacon icon  
+ => The **Event Log** window opens
 * In the **Event Log**, scroll up  
  => The cpp source files which include the modified headers were recompiled, and are therefore listed in the **Event Log**.
