@@ -33,7 +33,7 @@ Experience how **Runtime-Compiled C++** manages an unhandled exception.
  **=>** In **VisualStudio**, an unhandled exception message is displayed  
  **=>** **Pulse** is frozen
 * In **VisualStudio**, click _Continue_  
- **=>** In **Pulse**, the beacon icon shows an exclamation mark on a red background
+ **=>** In **Pulse**, the beacon icon shows an exclamation mark on a red background (small square in the bottom right-hand corner)
 * In **Pulse**, click the beacon icon  
  **=>** The **Event Log** window opens, stating that an exception has been caught
 * Close the **Event Log**
@@ -74,7 +74,7 @@ Set up **Runtime-Compiled C++** to automatically handle include files. Change th
 * Save **Behavior_RBC_Base.h**  
  **=>** In **Pulse*, the red cells move away from the enemy (green).  
    (Click New Game again if the game ended)
-* In **Pulse**, click the beacon icon  
+* In **Pulse**, click the beacon icon (small square in the bottom right-hand corner)  
  **=>** The **Event Log** window opens
 * In the **Event Log**, scroll up  
  **=>** The cpp source files which include the modified headers were recompiled, and are therefore listed in the **Event Log**.
