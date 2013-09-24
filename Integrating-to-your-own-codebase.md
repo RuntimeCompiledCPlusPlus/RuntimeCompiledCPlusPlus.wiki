@@ -1,6 +1,6 @@
 To integrate to your own codebase, you will need to include the following projects:
 
-* RuntimeCompiler_VS2010
+* RuntimeCompiler
 * RuntimeObjectSystem
 
 For a basic integration which doesn't include passing interfaces to your engine through a systems table, and also lacks support for error handling via runtime exceptions, see the ConsoleExample. The SimpleTest shows a more complete integration to a simple game engine.
