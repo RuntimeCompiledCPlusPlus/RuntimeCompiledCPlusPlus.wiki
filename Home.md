@@ -9,6 +9,7 @@ _Note: we're currently in progress with adding documentation, during which time 
 * [[Demo Tutorials]]
 * [[Integrating to your own codebase]]
 * [[Basic Runtime Classes]]
+* [[Specifying Include Directories]]
 * [[Using libraries from Runtime Modifiable Classes]]
 * [[Runtime Modifiable Header Files]]
 * [[Runtime Source Dependencies]]
