@@ -22,7 +22,7 @@ Use **Runtime-Compiled C++** to change the colour of objects whilst the **Pulse*
 
 ***
 # Tutorial02: Crash Protection
-Introducing **Runtime-Compiled C++** crash protection, this tutorial enables you to replicate the actions performed the [Crash Protection](http://vimeo.com/28445062) video.
+Introducing **Runtime-Compiled C++** crash protection, this tutorial enables you to replicate the actions performed the [Crash Protection](http://vimeo.com/28445062) video. Due to an issue with GDB, this works best in Visual Studio, XCode, or a visual debugger which can use LLDB.
 ## Objective
 Experience how **Runtime-Compiled C++** manages an unhandled exception.
 ## Steps
