@@ -1,7 +1,7 @@
 # Tutorials
 # Preconditions to all tutorials
 * Follow the installation instructions in [[Getting started with Runtime Compiled C Plus Plus]]. Use example **SimpleTest** to ensure the **Pulse** simulation is running. 
-* If possible, display **VisualStudio** and **Pulse** side by side.
+* If possible, display **Source Browser** (Visual Studio, XCode, Eclipse or text editor) and **Pulse** side by side.
 
 ***
 # Tutorial01: First steps
@@ -12,7 +12,7 @@ Use **Runtime-Compiled C++** to change the colour of objects whilst the **Pulse*
 * In **Pulse**
     - Click on the screen to start the simulation  
  **=>** Rotating red objects (blood cells) are displayed
-* In **VisualStudio** 
+* In **Source Browser** 
     + Open **GameObject.cpp**
     + Search for keyword: _[Tutorial01]_
     + Uncomment _m_pRenMesh->SetColor( AUColor(1,1,1) );_  
@@ -29,21 +29,21 @@ Experience how **Runtime-Compiled C++** manages an unhandled exception.
 * In **Pulse**
     - Click on the screen to start the simulation  
 **=>** Rotating red objects (blood cells) are displayed
-* In **VisualStudio** 
+* In **Source Browser** 
     - Open **GameObject.cpp**
     - Search for keyword: _[Tutorial02]_
     - Break the code: replace _m_pBehavior_ with _NULL_
     - Save GameObject.cpp  
  **=>** In **VisualStudio**, an unhandled exception message is displayed  
  **=>** **Pulse** is frozen
-* In **VisualStudio**
+* In **Source Browser**
     - Click _Continue_  
  **=>** In **Pulse**, the beacon icon shows an exclamation mark on a red background (small square in the bottom right-hand corner)
 * In **Pulse**
     - Click the beacon icon  
 **=>** The **Event Log** window opens, stating that an exception has been caught
     - Close the **Event Log**
-* In **VisualStudio**
+* In **Source Browser**
     - Fix the code: replace _NULL_ with _m_pBehavior_
     - Save **GameObject.cpp**  
  **=>** **Pulse** resumes its original behavior: rotating blood cells are displayed  
@@ -61,7 +61,7 @@ Set up **Runtime-Compiled C++** to automatically handle include files. Change th
 * In **Pulse**
     - Click on the button with a cog symbol, in the upper left-hand corner
     - Click _New Game_
-* In **VisualStudio**
+* In **Source Browser**
     - Open **BB_Individual_RBC.h**
         + Search for keyword: _[Tutorial03]_
         + Uncomment _SERIALIZE(visible_dangerous);_  
