@@ -1,4 +1,4 @@
-# Tutorials
+# Demo Tutorials
 # Preconditions to all tutorials
 * Follow the installation instructions in [[Getting started with Runtime Compiled C Plus Plus]]. Use example **SimpleTest** to ensure the **Pulse** simulation is running. 
 * If possible, display **Source Browser** (Visual Studio, XCode, Eclipse or text editor) and **Pulse** side by side.
