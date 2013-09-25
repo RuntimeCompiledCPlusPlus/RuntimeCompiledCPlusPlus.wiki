@@ -34,4 +34,4 @@ The Console Example project has a simple runtime modifiable class defined as fol
 
     REGISTERCLASS(RuntimeObject01);
 
-The **IUpdateable** class defines an interface for the Update function. **TInterface<IID_IUPDATEABLE,IUpdateable>** is a template function which takes an enum and a class to derive from, adn implements the **GetInterace()** method for getting hold of a pointer to a particular interface (fast dynamic casting via an enum). The **REGISTERCLASS** macro registers the class with a constructor so that the runtime factory system can swap objects at runtime.
+The **IUpdateable** class defines an interface for the Update function. **TInterface<IID_IUPDATEABLE,IUpdateable>** is a template class which takes an enum and a class to derive from, adn implements the **GetInterace()** method for getting hold of a pointer to a particular interface (fast dynamic casting via an enum). The **REGISTERCLASS** macro registers the class with a constructor so that the runtime factory system can swap objects at runtime.
