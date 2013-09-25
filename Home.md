@@ -8,5 +8,5 @@ _Note: we're currently in progress with adding documentation, during which time 
 * [[Getting Started with Runtime Compiled C Plus Plus]]
 * [[Demo Tutorials]]
 * [[Integrating to your own codebase]]
-* [[Programming with RCCpp]]
+* [[Basic Runtime Classes]]
 * [[Known Issues]]
