@@ -50,7 +50,7 @@ Experience how **Runtime-Compiled C++** manages an unhandled exception.
  **=>** The beacon icon no longer shows an exclamation mark.
 
 ## Note
-* If you're running 64bit Windows 7 with AVX support, you may find problems in general with seeing the stack in any program correctly, see [this article](http://www.altdevblogaday.com/2012/07/06/when-even-crashing-doesnt-work/) and [the follow up](http://www.altdevblogaday.com/2012/07/20/more-adventures-in-failing-to-crash-properly/) for more information. Running the 64bit version of the code appears to work well.
+* If you're running 64bit Windows 7 with AVX support, you may find problems in general with seeing the stack in any 32bit program correctly, see [this article](http://www.altdevblogaday.com/2012/07/06/when-even-crashing-doesnt-work/) and [the follow up](http://www.altdevblogaday.com/2012/07/20/more-adventures-in-failing-to-crash-properly/) for more information. Running the 64bit version of the code appears to work well, and as of [August 2013 this issue should be fixed](http://randomascii.wordpress.com/2013/09/05/developers-rejoice-again/)
 
 ***
 # Tutorial03: Include File Tracking
