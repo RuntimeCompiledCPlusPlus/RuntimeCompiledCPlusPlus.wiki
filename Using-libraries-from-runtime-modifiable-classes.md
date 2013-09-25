@@ -4,6 +4,7 @@ The library string passed in is dependent on compiler/OS. On Windows, simply spe
 
 For example:
 
+    #include "RuntimeLinkLibrary.h"
     #ifdef _WIN32
         RUNTIME_COMPILER_LINKLIBRARY( "opengl32.lib");
     #elif __APPLE__
@@ -14,4 +15,4 @@ For example:
 
 This is most conveniently done by adding this to a header file which you then include for each runtime modifiable source file which uses these libraries.
 
-For libraries not on the compiler path, you need to add the path by calling RuntimeObjectSystem::AddLibraryDir("/path/to/library/");
+For libraries not on the compiler path, you need to add the path by calling **RuntimeObjectSystem::AddLibraryDir("/path/to/library/")**;
