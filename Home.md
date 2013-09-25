@@ -8,7 +8,7 @@ _Note: we're currently in progress with adding documentation, during which time 
 * [[Getting Started with Runtime Compiled C Plus Plus]]
 * [[Demo Tutorials]]
 * [[Integrating to your own codebase]]
-* [[Basic Runtime Classes]]
+* [[Runtime Modifiable Classes]]
 * [[Specifying Include Directories]]
 * [[Using libraries from Runtime Modifiable Classes]]
 * [[Runtime Modifiable Header Files]]
