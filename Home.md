@@ -6,7 +6,7 @@ _Note: we're currently in progress with adding documentation, during which time 
 
 ## Content
 * [[Getting Started with Runtime Compiled C Plus Plus]]
-* [[Tutorials]]
+* [[Demo Tutorials]]
 * [[Integrating to your own codebase]]
 * [[Programming with RCCpp]]
 * [[Known Issues]]
