@@ -8,7 +8,7 @@ To add support for new compilers or operating systems you'll need to alter or ad
   
 The RuntimeObjectsystem could optionally be replaced with your own system should you desire a different methodology, for example function based.
 
-##Basic code inferstructure
+##Basic code infrastructure
 
 For a basic integration which doesn't include passing interfaces to your engine through a systems table, and also lacks support for error handling via runtime exceptions, see the ConsoleExample. The SimpleTest shows a more complete integration to a simple game engine.
 
