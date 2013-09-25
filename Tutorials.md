@@ -34,7 +34,7 @@ Experience how **Runtime-Compiled C++** manages an unhandled exception.
     - Search for keyword: _[Tutorial02]_
     - Break the code: replace _m_pBehavior_ with _NULL_
     - Save GameObject.cpp  
- **=>** In **VisualStudio**, an unhandled exception message is displayed  
+ **=>** In **Source Browser**, an unhandled exception message is displayed  
  **=>** **Pulse** is frozen
 * In **Source Browser**
     - Click _Continue_  
