@@ -14,4 +14,4 @@ This can then be safely called via:
 
     pRuntimeObjectSystem->TryProtectedFunction( &g_Protected );
 
-To re-enable the protected function (for example after a compile has completed), call the g_Protected.ClearExceptions();
+To re-enable the protected function, call the g_Protected.ClearExceptions();. This is automatically done when after new code has been loaded after a runtime compile.
