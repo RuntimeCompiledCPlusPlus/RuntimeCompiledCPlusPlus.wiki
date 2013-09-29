@@ -3,6 +3,7 @@ Idea's and Thoughts in no particular order (feel free to comment on these over a
 
 * Move all example code to examples.
 * Add RCCpp:: namespace.
+* Investigate support for C style APIs. These can be runtime compiled using the [[Runtime Source Dependencies]] system, but this only permits the changes to be taken up by other runtime compiled code. Thus a system needs to be added to modify plain C style function pointers.
 * Rename IObject to IRuntimeCompiled or similar, along with a few other similar name changes for consistency.
 * Improve example SimpleTest app so that it has example features of all RCC++ functionality.
 * Add further examples under their own git repo (so they don't need to be downloaded along with RCC++). Maintenance of these is an issue here so this may wait for the rest.
