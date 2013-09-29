@@ -35,3 +35,18 @@ The Console Example project has a simple runtime modifiable class defined as fol
     REGISTERCLASS(RuntimeObject01);
 
 The **IUpdateable** class defines an interface for the Update function. **TInterface<IID_IUPDATEABLE,IUpdateable>** is a template class which takes an enum and a class to derive from, and implements the **GetInterace()** method for getting hold of a pointer to a particular interface (fast dynamic casting via an enum). The **REGISTERCLASS** macro registers the class with a constructor so that the runtime factory system can swap objects at runtime.
+
+## Singletons
+RCC++ can be used to ensure certain classes never have more than one instance created, and this can be automatically instantiated using the macro:
+
+    REGISTERSINGLETON( CLASSNAME, bIsAutoConstructSingleton );
+
+which is defined in the header:
+
+    #include "ObjectInterfacePerModule.h"
+
+This is used as per the REGISTERCLASS macro. The second boolean parameter can be set to true to have the class automatically constructed and initialized by the RuntimeObjectSystem. This should only be used if initialization order is not important.
+
+Calling Construct for a singleton will return only one instance. If the singleton is not registered as auto-construct it should be initialized on first creation.
+
+The demo example SimpleTest has two singleton examples - the MainMenu and MainObject classes.
