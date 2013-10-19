@@ -16,5 +16,6 @@ _Note: we're currently in progress with adding documentation, during which time 
 * [[Error protection]]
 * [[Build Tests]]
 * [[Disabling Runtime Compilation]]
+* [[Source Code location discovery]]
 * [[Known Issues]]
 * [[Roadmap]]
