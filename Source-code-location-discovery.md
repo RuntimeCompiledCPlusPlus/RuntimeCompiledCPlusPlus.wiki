@@ -3,7 +3,7 @@ The RuntimeObjectSystem automatically searches for source files, attempting to d
 1. The original location of the source.
 2. A previously discovered source directory.
 3. A directory which shares a common root with the executable.
-4. A directory which shares a common root with a user provided directory through the AddPathToSourceSearch function.
+4. A directory which shares a common root with a user provided directory through the **AddPathToSourceSearch** function.
 
 A common root is a directory where part of the original source path matches the path from the common root. So if there is a common root _/projectfiles/myproject/_ and the original source file is _/aproject/source/source.cpp_ then the following matches could be found if they existed:
 
