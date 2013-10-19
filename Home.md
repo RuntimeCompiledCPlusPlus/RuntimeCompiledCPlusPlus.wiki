@@ -15,5 +15,6 @@ _Note: we're currently in progress with adding documentation, during which time 
 * [[Runtime Source Dependencies]]
 * [[Error protection]]
 * [[Build Tests]]
+* [[Disabling Runtime Compilation]]
 * [[Known Issues]]
 * [[Roadmap]]
