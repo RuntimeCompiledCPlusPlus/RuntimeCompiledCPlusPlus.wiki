@@ -21,4 +21,4 @@ Developers can use the _RuntimeObjectSystem::FindFiles_ function to locate files
 
 _RuntimeObjectSystem::AddIncludeDir and _RuntimeObjectSystem::AddLibraryDir do not search for the paths provided, so these should be located prior to adding them. See the SimpleTest demo for example code.
 
-A good practice is to provide developers a means to configure their source paths using AddPathToSourceSearch, either through configuration files or a dialogue box for example.
+A good practice is to provide developers a means to configure their source paths using **AddPathToSourceSearch**, either through configuration files or a dialogue box for example.
