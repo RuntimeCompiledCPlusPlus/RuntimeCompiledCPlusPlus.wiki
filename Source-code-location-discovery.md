@@ -20,3 +20,5 @@ A common root is a directory where part of the original source path matches the 
 Developers can use the _RuntimeObjectSystem::FindFiles_ function to locate files. A common pattern is to use _FindFiles( __FILE__ )_ to locate the current source file, and then use this to construct a path relative to the source file.
 
 _RuntimeObjectSystem::AddIncludeDir and _RuntimeObjectSystem::AddLibraryDir do not search for the paths provided, so these should be located prior to adding them. See the SimpleTest demo for example code.
+
+A good practice is to provide developers a means to configure their source paths using AddPathToSourceSearch, either through configuration files or a dialogue box for example.
