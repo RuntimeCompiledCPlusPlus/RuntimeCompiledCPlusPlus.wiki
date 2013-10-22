@@ -1,6 +1,7 @@
 Idea's and Thoughts in no particular order (feel free to comment on these over at the [blog](http://runtimecompiledcplusplus.blogspot.com/) or the [RCC++ discussion group](http://groups.google.com/group/runtimecompiledcplusplus):
 
 
+* Add 'projects' for having settings (include dir/lib  dirs etc.) which can be controlled on a per file basis with minimal overhead.
 * Move all example code to examples.
 * Add RCCpp:: namespace.
 * Investigate support for C style APIs. These can be runtime compiled using the [[Runtime Source Dependencies]] system, but this only permits the changes to be taken up by other runtime compiled code. Thus a system needs to be added to modify plain C style function pointers.
