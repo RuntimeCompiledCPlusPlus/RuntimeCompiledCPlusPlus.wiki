@@ -17,5 +17,6 @@ _Note: we're currently in progress with adding documentation, during which time 
 * [[Build Tests]]
 * [[Disabling Runtime Compilation]]
 * [[Source Code location discovery]]
+* [[Using ProjectsIds and Projects]]
 * [[Known Issues]]
 * [[Roadmap]]
