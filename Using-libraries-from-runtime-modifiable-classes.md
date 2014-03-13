@@ -16,3 +16,16 @@ For example:
 This is most conveniently done by adding this to a header file which you then include for each runtime modifiable source file which uses these libraries.
 
 For libraries not on the compiler path, you need to add the path by calling **RuntimeObjectSystem::AddLibraryDir("/path/to/library/")**;
+
+Library paths can be controlled [[Using ProjectIds and Projects]], for example:
+
+    enum ePROJECTIDS
+    {
+        PROJECTID_DEFAULT = 0,
+        PROJECTID_MODULE_AI,
+        PROJECTID_MODULE_GAME,
+        PROJECTID_MODULE_RENDERING,
+        PROJECTID_MODULE_AUDIO,
+        PROJECTID_MODULE_UI,
+    };
+    m_pRuntimeObjectSystem->AddLibraryDir("/path/to/library/");
