@@ -4,16 +4,34 @@ The library string passed in is dependent on compiler/OS. On Windows, simply spe
 
 For example:
 
+Header file
+    // RuntimeOpenGL.h
+    #pragma once
     #include "RuntimeLinkLibrary.h"
     #ifdef _WIN32
+        #include <GL/gl.h>
         RUNTIME_COMPILER_LINKLIBRARY( "opengl32.lib");
     #elif __APPLE__
+        #include <OpenGL/gl.h>
         RUNTIME_COMPILER_LINKLIBRARY( "-framework OpenGL");
     #elif __linux
+        #include <GL/gl.h>
         RUNTIME_COMPILER_LINKLIBRARY( "-lOpenGL32");
     #endif
+Source file
+    // Source file - RuntimeRenderer.cpp
+    #include "RuntimeOpenGL.h"
+    #include "IRenderer.h"
+    #include "ObjectInterfacePerModule.h"
 
-This is most conveniently done by adding this to a header file which you then include for each runtime modifiable source file which uses these libraries.
+    class RuntimeRenderer : public IRenderer
+    {
+         //impelementation of RCC++ IRenderer interface which is based off RCC++ IObject
+    };
+    REGISTERCLASS( RuntimeRenderer  ); // must come after RUNTIME_COMPILER_LINKLIBRARY to pick these up
+
+
+This is most conveniently done by adding this to a header file which you then include for each runtime modifiable source file which uses these libraries, as shown in the example above. Note that the RUNTIME_COMPILER_LINKLIBRARY  macro is picked up by the REGISTERCLASS macro and must come before it.
 
 For libraries not on the compiler path, you need to add the path by calling **RuntimeObjectSystem::AddLibraryDir("/path/to/library/")**;
 
