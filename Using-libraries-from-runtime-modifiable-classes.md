@@ -5,6 +5,7 @@ The library string passed in is dependent on compiler/OS. On Windows, simply spe
 For example:
 
 Header file
+
     // RuntimeOpenGL.h
     #pragma once
     #include "RuntimeLinkLibrary.h"
@@ -18,7 +19,9 @@ Header file
         #include <GL/gl.h>
         RUNTIME_COMPILER_LINKLIBRARY( "-lOpenGL32");
     #endif
+
 Source file
+
     // Source file - RuntimeRenderer.cpp
     #include "RuntimeOpenGL.h"
     #include "IRenderer.h"
