@@ -49,4 +49,4 @@ Library paths can be controlled [[Using ProjectIds and Projects]], for example:
         PROJECTID_MODULE_AUDIO,
         PROJECTID_MODULE_UI,
     };
-    m_pRuntimeObjectSystem->AddLibraryDir("/path/to/library/");
+    m_pRuntimeObjectSystem->AddLibraryDir("/path/to/library/", PROJECTID_MODULE_GAME );
