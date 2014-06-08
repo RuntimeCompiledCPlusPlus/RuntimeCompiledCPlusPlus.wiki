@@ -19,5 +19,5 @@ _Note: we're currently in progress with adding documentation, during which time 
 * [[Source Code location discovery]]
 * [[Using ProjectIds and Projects]]
 * [[Known Issues]]
-* [[Alteratives]]
+* [[Alternatives]]
 * [[Roadmap]]
