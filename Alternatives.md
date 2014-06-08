@@ -2,7 +2,7 @@ We believe RCC++ is a good overall standard C++ approach which is easy to use, a
 
 * the [Bitsquid engine](http://www.bitsquid.se/) has hot reloading of game dlls.
 * [Hot Reload from Unreal Engine 4](https://www.unrealengine.com/products/unreal-engine-4)
-* Cern have a [JIT C++ compiler made using Clang/LLCM](http://root.cern.ch/drupal/content/cling).
+* Cern have a [JIT C++ compiler made using Clang/LLCM called Cling](http://root.cern.ch/drupal/content/cling).
 * There's a plugin for Visual Studio (pro versions only) called [Alcantarea](http://alcantarea-cpp.com/).
 * The author of Alcantarea, @i-saint, has an open source dynamic patcher for Runtime C++ editing https://github.com/i-saint/DynamicPatcher
 * [Recode](http://www.indefiant.com/); a Visual Studio plugin developed by an ex-Crytek colleague.
