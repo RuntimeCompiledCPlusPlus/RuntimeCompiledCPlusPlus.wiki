@@ -5,6 +5,7 @@ We believe RCC++ is a good overall standard C++ approach which is easy to use, a
 * Cern have a [JIT C++ compiler made using Clang/LLCM](http://root.cern.ch/drupal/content/cling).
 * There's a plugin for Visual Studio (pro versions only) called [Alcantarea](http://alcantarea-cpp.com/).
 * The author of Alcantarea, @i-saint, has an open source dynamic patcher for Runtime C++ editing https://github.com/i-saint/DynamicPatcher
+* [Recode](http://www.indefiant.com/); a Visual Studio plugin developed by an ex-Crytek colleague.
 * The Molecular Engine has implemented a [similar system](http://molecularmusings.wordpress.com/2013/08/27/using-runtime-compiled-c-code-as-a-scripting-language/).
 * Don Williamson mentions that Splinter Cell had live editing of C++ code in this article on [reflection](http://www.altdevblogaday.com/2011/09/25/reflection-in-c-part-1-introduction/).
 * Visual Studio has Edit & Continue, but this has issues with doing much of any reasonable scope.
