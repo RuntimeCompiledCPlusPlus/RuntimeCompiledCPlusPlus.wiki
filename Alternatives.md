@@ -1,6 +1,6 @@
 We believe RCC++ is a good overall standard C++ approach which is easy to use, available across a number of platforms and relatively easy to port. There are however a few alternative implementations for compiling C++ at runtime.
 
-* Bitsquid have hot reloading of game dlls.
+* the [Bitsquid engine](http://www.bitsquid.se/) has hot reloading of game dlls.
 * [Hot Reload from Unreal Engine 4](https://www.unrealengine.com/products/unreal-engine-4)
 * Cern have a [JIT C++ compiler made using Clang/LLCM](http://root.cern.ch/drupal/content/cling).
 * There's a plugin for Visual Studio (pro versions only) called [Alcantarea](http://alcantarea-cpp.com/).
