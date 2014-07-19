@@ -20,3 +20,10 @@ The main steps in your code required are:
 * Regularly call RuntimeObjectSystem::GetFileChangeNotifier()->Update(dt), where dt is the time difference since it was last called.
 * Regularly check if a compile has been completed via RuntimeObjectSystem::GetIsCompiledComplete() and load the module if desired through RuntimeObjectSystem::LoadCompiledModule()
 
+##Interfacing to other code
+
+Three basic methods exist to interface to other code (other than using headers).
+
+1. For C++ code which can be sensibly used through a virtual interface (or for structures of C function pointers) we recommend [[Using the SystemTable to pass interfaces to Runtime Compiled Code]].
+2. For large C or C++ libraries we recommend linking [[Using libraries from Runtime Modifiable Classes]].
+3. For smaller pieces of code, you can use [[Runtime Source Dependencies]].
