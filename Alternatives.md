@@ -9,4 +9,5 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * The Molecular Engine has implemented a [similar system](http://molecularmusings.wordpress.com/2013/08/27/using-runtime-compiled-c-code-as-a-scripting-language/).
 * [An RCC++ implementation has been added to the Urho3D](http://urho3d.prophpbb.com/topic308.html) permissively licensed game engine on the [RCCpp branch](https://github.com/pamarcos/Urho3D/tree/RCCpp).
 * Don Williamson mentions that Splinter Cell had live editing of C++ code in this article on [reflection](http://www.altdevblogaday.com/2011/09/25/reflection-in-c-part-1-introduction/).
+* A simple single file live code project exists for openFrameworks https://github.com/mazbox/livecode-cplusplus
 * Visual Studio has Edit & Continue, but this has issues with doing much of any reasonable scope.
