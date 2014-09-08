@@ -1,1 +1,0 @@
-The Object Constructor History in the Object Factory gives developers Undo / Redo functionality for their code changes.
