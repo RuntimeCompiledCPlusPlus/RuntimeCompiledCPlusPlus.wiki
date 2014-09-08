@@ -20,3 +20,4 @@ This is controlled via the `IObjectFactorySystem` interface functions:
     // undo calls causes location +1, redo -1 bounded by HistorySize and 0.
     virtual int					GetObjectContstructorHistoryLocation() = 0;
 
+The default history size is 0, meaning undo/redo is turned off. Set this to a non zero positive value to activate undo/redo - the memory usage should be fairly low as it only stores vectors of pointers to the before and after versions of changed object constructors. Take care as to where you call the undo/redo calls, as this will result in the changed objects being deleted after the new ones are created, so if called from that code any non static members accessed after the call may be invalid.
