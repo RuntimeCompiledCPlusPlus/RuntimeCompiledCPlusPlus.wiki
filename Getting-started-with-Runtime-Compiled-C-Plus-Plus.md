@@ -3,7 +3,7 @@
 - Windows XP+, Visual Studio 2008+. Note we currently distribute only the VS 2010 solution and projects.
 - Mac OS X 10.7+ with XCode 4.
 - Linux using Eclipse CDT (tested Ubuntu 12.04 64bit).
-- cmake (many thanks to user join_the_fun from reddit)
+- cmake (many thanks to user join_the_fun from reddit) for Linux.
 
 For Visual Studio and XCode the main project file is found in the Aurora directory. All dependencies should be normally present.
 
