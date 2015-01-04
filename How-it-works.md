@@ -12,3 +12,5 @@ There's a fair amount of processing going on under the hood of RCC++, but here's
 1. Error recovery protects much of this in case of errors in the code and object swap / serialization process.
 1. Any runtime modifiable classes should have serialized out their pointers through an object id system so that on reload they point to the new instances.
 1. Non runtime modifiable code should ensure that an OnConstructorsAdded listener is added, and on being called they should change object pointers using the object id.
+
+This is relatively complicated, but it significantly increases the performance of making changes over compiling a whole module along with loading and saving the entire state.
