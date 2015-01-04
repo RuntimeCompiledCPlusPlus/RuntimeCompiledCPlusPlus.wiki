@@ -10,6 +10,8 @@ The RuntimeObjectsystem could optionally be replaced with your own system should
 
 We have found that on gcc under Linux the path embedded in code is relative to the compile dir, in this case set the define COMPILE_PATH="$(PWD)/";
 
+With Visual Studio compiler make sure to compile with "/FC" option in order to get full filenames.
+
 ##Basic code infrastructure
 
 For a basic integration which doesn't include passing interfaces to your engine through a systems table, and also lacks support for error handling via runtime exceptions, see the ConsoleExample. The SimpleTest shows a more complete integration to a simple game engine.
