@@ -4,7 +4,13 @@ For more information, see our [blog](http://runtimecompiledcplusplus.blogspot.co
 
 _Note: we're currently in progress with adding documentation, during which time there may be some missing links and/or temporary inconsistencies in the docs_
 
-## Content
+## About Runtime Compiled C++
+* [[How it works]]
+* [[Known Issues]]
+* [[Alternatives]]
+* [[Roadmap]]
+
+## Using Runtime Compiled C++
 * [[Getting Started with Runtime Compiled C Plus Plus]]
 * [[Demo Tutorials]]
 * [[Integrating to your own codebase]]
@@ -22,6 +28,3 @@ _Note: we're currently in progress with adding documentation, during which time 
 * [[Using ProjectIds and Projects]]
 * [[Undo & Redo via the Object Constructor History]]
 * [[Controlling Optimization Levels]]
-* [[Known Issues]]
-* [[Alternatives]]
-* [[Roadmap]]
