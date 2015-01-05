@@ -1,5 +1,3 @@
-**In progress... being updated...**
-
 There's a fair amount of processing going on under the hood of RCC++, but here's a brief overview of the technique:
 
 1. At compile time a set of macros and templates generate file name information and dependency information for the code from the markup added by the developer.
