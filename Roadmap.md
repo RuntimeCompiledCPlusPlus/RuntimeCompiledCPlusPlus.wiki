@@ -1,7 +1,7 @@
 Idea's and Thoughts in no particular order (feel free to comment on these over at the [blog](http://runtimecompiledcplusplus.blogspot.com/) or the [RCC++ discussion group](http://groups.google.com/group/runtimecompiledcplusplus):
 
 
-* DONE. See [[Using ProjectIds and Projects]] Add 'projects' for having settings (include dir/lib  dirs etc.) which can be controlled on a per file basis with minimal overhead.
+* **DONE**. See [[Using ProjectIds and Projects]] Add 'projects' for having settings (include dir/lib  dirs etc.) which can be controlled on a per file basis with minimal overhead.
 * Add UTF8 support for file locations.
 * Move all example code to examples.
 * Add RCCpp:: namespace.
