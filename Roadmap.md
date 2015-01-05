@@ -14,4 +14,4 @@ Idea's and Thoughts in no particular order (feel free to comment on these over a
 * Rename project from Aurora to RuntimeCompiledCpp or similar.
 * Rename example SimpleTest to Pulse (since it's not simple).
 * Add support for switching from release to debug at runtime, which can be useful for improved debugging.
-* Add support for the [/d2Zi+ flag for improved debugging](http://randomascii.wordpress.com/2013/09/11/debugging-optimized-codenew-in-visual-studio-2012/) in VS2012
+* **DONE** Add support for the [/d2Zi+ flag for improved debugging](http://randomascii.wordpress.com/2013/09/11/debugging-optimized-codenew-in-visual-studio-2012/) in VS2012
