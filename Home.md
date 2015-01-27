@@ -28,3 +28,4 @@ _Note: we're currently in progress with adding documentation, during which time 
 * [[Using ProjectIds and Projects]]
 * [[Undo & Redo via the Object Constructor History]]
 * [[Controlling Optimization Levels]]
+* [[Specifying the Compiler]]
