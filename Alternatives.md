@@ -10,4 +10,5 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * [An RCC++ implementation has been added to the Urho3D](http://urho3d.prophpbb.com/topic308.html) permissively licensed game engine on the [RCCpp branch](https://github.com/pamarcos/Urho3D/tree/RCCpp).
 * Don Williamson mentions that Splinter Cell had live editing of C++ code in this article on [reflection](http://www.altdevblogaday.com/2011/09/25/reflection-in-c-part-1-introduction/).
 * A simple single file live code project exists for openFrameworks https://github.com/mazbox/livecode-cplusplus
+* Casey Muratori's Handmade Hero's project shows a simple and powerful method for runtime compilation of C code (which should also work with C++) https://www.youtube.com/watch?v=xrUSrVvB21c.
 * Visual Studio has Edit & Continue, but this has issues with doing much of any reasonable scope.
