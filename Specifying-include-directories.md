@@ -2,7 +2,7 @@ RCC++ is designed to work irrespective of the build system you use, so include d
 
 A common way to include files in the source tree is to use something like:
 
-    FileSystemUtils::Path basePath( __FILE__ );
+    FileSystemUtils::Path basePath = m_pRuntimeObjectSystem->FindFile( __FILE__ );
     FileSystemUtils::Path includeDir = basePath.ParentPath() / "Include";
     m_pRuntimeObjectSystem->AddIncludeDir(includeDir.c_str());
 
