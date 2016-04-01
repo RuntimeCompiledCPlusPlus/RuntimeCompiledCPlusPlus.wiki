@@ -11,4 +11,5 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * Don Williamson mentions that Splinter Cell had live editing of C++ code in this article on [reflection](http://altdevblog.com/2012/01/03/reflection-in-c-part-2-the-simple-implementation-of-splinter-cell/).
 * A simple single file live code project exists for openFrameworks https://github.com/mazbox/livecode-cplusplus
 * Casey Muratori's Handmade Hero's project shows a simple and powerful method for runtime compilation of C code (which should also work with C++) https://www.youtube.com/watch?v=xrUSrVvB21c.
+* Chris Wellons has been blogged about both [using libraries for hotloading of C on Linux](http://nullprogram.com/blog/2014/12/23/) and [hotpatching C functions](http://nullprogram.com/blog/2016/03/31/).
 * Visual Studio has Edit & Continue, but this has issues with doing much of any reasonable scope.
