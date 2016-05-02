@@ -4,6 +4,7 @@
 - Mac OS X 10.7+ with XCode 4.
 - Linux using Eclipse CDT (tested Ubuntu 12.04 64bit).
 - cmake (many thanks to user join_the_fun from reddit) for Linux.
+- A MinGW port exists here: https://github.com/BobSmun/RuntimeCompiledCPlusPlus/tree/MinGWw64_Support
 
 For Visual Studio and XCode the main project file is found in the Aurora directory. All dependencies should be normally present.
 
