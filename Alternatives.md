@@ -1,14 +1,16 @@
 We believe RCC++ is a good overall standard C++ approach to runtime editing of code which is easy to use, available across a number of platforms and relatively easy to port. There are however a few alternative implementations for compiling C++ at runtime.
 
-* the [Bitsquid engine](http://www.bitsquid.se/) has hot reloading of game dlls.
+
+* [Recode](http://www.indefiant.com/); a Visual Studio plugin developed by an ex-Crytek colleague.
 * [Hot Reload from Unreal Engine 4](https://www.unrealengine.com/products/unreal-engine-4)
 * Cern have a [JIT C++ compiler made using Clang/LLCM called Cling](http://root.cern.ch/drupal/content/cling).
+* The [JUCE](https://www.juce.com/) C++ cross-platform framework has a project management tool called [The Projucer](https://www.juce.com/features) which has an Instant Compilation Environment engine (the ICE engine).
 * There's a plugin for Visual Studio called [Alcantarea](http://alcantarea-cpp.com/), now [open source on Github](https://github.com/i-saint/Alcantarea).
 * The author of Alcantarea, @i-saint, has an open source dynamic patcher for Runtime C++ editing https://github.com/i-saint/DynamicPatcher
-* [Recode](http://www.indefiant.com/); a Visual Studio plugin developed by an ex-Crytek colleague.
-* The Molecular Engine has implemented a [similar system](http://molecularmusings.wordpress.com/2013/08/27/using-runtime-compiled-c-code-as-a-scripting-language/).
 * [An RCC++ implementation has been added to the Urho3D](http://urho3d.prophpbb.com/topic308.html) permissively licensed game engine on the [RCCpp branch](https://github.com/pamarcos/Urho3D/tree/RCCpp).
 * Don Williamson mentions that Splinter Cell had live editing of C++ code in this article on [reflection](http://altdevblog.com/2012/01/03/reflection-in-c-part-2-the-simple-implementation-of-splinter-cell/).
+* the [Bitsquid engine](http://www.bitsquid.se/) has hot reloading of game dlls.
+* The Molecular Engine has implemented a [similar system](http://molecularmusings.wordpress.com/2013/08/27/using-runtime-compiled-c-code-as-a-scripting-language/).
 * A simple single file live code project exists for openFrameworks https://github.com/mazbox/livecode-cplusplus
 * Casey Muratori's Handmade Hero's project shows a simple and powerful method for runtime compilation of C code (which should also work with C++) https://www.youtube.com/watch?v=xrUSrVvB21c.
 * Chris Wellons has been blogged about both [using libraries for hotloading of C on Linux](http://nullprogram.com/blog/2014/12/23/) and [hotpatching C functions](http://nullprogram.com/blog/2016/03/31/).
