@@ -3,7 +3,7 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 
 * [Recode](http://www.indefiant.com/); a Visual Studio plugin developed by an ex-Crytek colleague.
 * [Hot Reload from Unreal Engine 4](https://www.unrealengine.com/products/unreal-engine-4)
-* Cern have a [JIT C++ compiler made using Clang/LLCM called Cling](http://root.cern.ch/drupal/content/cling).
+* CERN has a [JIT C++ compiler made using Clang/LLCM called Cling](http://root.cern.ch/drupal/content/cling).
 * The [JUCE](https://www.juce.com/) C++ cross-platform framework has a project management tool called [The Projucer](https://www.juce.com/features) which has an Instant Compilation Environment engine (the ICE engine).
 * There's a plugin for Visual Studio called [Alcantarea](http://alcantarea-cpp.com/), now [open source on Github](https://github.com/i-saint/Alcantarea).
 * The author of Alcantarea, @i-saint, has an open source dynamic patcher for Runtime C++ editing https://github.com/i-saint/DynamicPatcher
