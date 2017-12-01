@@ -7,6 +7,7 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * [cr.h A Simple C Hot Reload library](https://fungos.github.io/blog/2017/11/20/cr.h-a-simple-c-hot-reload-header-only-library/) open source C implementation from [Danny Grein](https://github.com/fungos), with [code on Github](https://github.com/fungos/cr)
 * [CToy, an interactive C99 coding environment based on TCC](https://github.com/anael-seghezzi/ctoy#ctoy).
 * CERN has a [JIT C++ compiler made using Clang/LLCM called Cling](http://root.cern.ch/drupal/content/cling).
+* Project Jupyter, a multi-language interactive computing environment now has [an interactive C++ workflow](https://blog.jupyter.org/interactive-workflows-for-c-with-jupyter-fe9b54227d92) based on Cling.
 * The [JUCE](https://www.juce.com/) C++ cross-platform framework has a project management tool called [The Projucer](https://www.juce.com/features) which has an Instant Compilation Environment engine (the ICE engine).
 * There's a plugin for Visual Studio called [Alcantarea](http://alcantarea-cpp.com/), now [open source on Github](https://github.com/i-saint/Alcantarea).
 * The author of Alcantarea, @i-saint, has an open source dynamic patcher for Runtime C++ editing https://github.com/i-saint/DynamicPatcher
