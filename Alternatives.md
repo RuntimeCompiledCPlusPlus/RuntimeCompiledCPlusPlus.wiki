@@ -12,6 +12,7 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * There's a plugin for Visual Studio called [Alcantarea](http://alcantarea-cpp.com/), now [open source on Github](https://github.com/i-saint/Alcantarea).
 * The author of Alcantarea, @i-saint, has an open source dynamic patcher for Runtime C++ editing https://github.com/i-saint/DynamicPatcher
 * [An RCC++ implementation has been added to the Urho3D](http://urho3d.prophpbb.com/topic308.html) permissively licensed game engine on the [RCCpp branch](https://github.com/pamarcos/Urho3D/tree/RCCpp).
+* [Runtime Compiled C++ in Maya tutorial and code](https://sonictk.github.io/maya_hot_reload_example_public/) from [Siew Yi Liang](https://twitter.com/ylsiew) shows how to develop a live C++ coding Maya plugin.
 * Don Williamson mentions that Splinter Cell had live editing of C++ code in this article on [reflection](http://altdevblog.com/2012/01/03/reflection-in-c-part-2-the-simple-implementation-of-splinter-cell/).
 * the [Bitsquid engine](http://www.bitsquid.se/) has hot reloading of game dlls.
 * The Molecular Engine has implemented a [similar system](http://molecularmusings.wordpress.com/2013/08/27/using-runtime-compiled-c-code-as-a-scripting-language/).
