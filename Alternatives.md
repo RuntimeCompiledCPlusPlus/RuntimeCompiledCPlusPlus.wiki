@@ -19,6 +19,7 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * A simple single file live code project exists for openFrameworks https://github.com/mazbox/livecode-cplusplus
 * Casey Muratori's Handmade Hero's project shows a simple and powerful method for runtime compilation of C code (which should also work with C++) https://www.youtube.com/watch?v=xrUSrVvB21c.
 * Chris Wellons has been blogged about both [using libraries for hotloading of C on Linux](http://nullprogram.com/blog/2014/12/23/) and [hotpatching C functions](http://nullprogram.com/blog/2016/03/31/).
+* Michael Chourdakis wrote and article on Code Project about [HotPatching](https://www.codeproject.com/Articles/1043089/HotPatching-VERY-Deep-Inside).
 * [Randy Gaul](https://github.com/RandyGaul) discusses [Runtime Compiled C++ with regards to writing game engines](http://www.randygaul.net/2017/02/24/writing-a-game-engine-in-2017/), with a [working example on Github](https://github.com/RandyGaul/C-Hotloading).
 * [Tomasz Stachowiak‏](https://twitter.com/h3r2tic) discusses [how to directly load .obj files on Windows, and how to manually link DLLs at runtime](https://h3r2tic.github.io/posts/how-not-to-use-dlls/)
 * [Niklas Gray](https://twitter.com/niklasfrykholm) discusses [how The Machinery handles hot reloading of plugin DLLs](http://ourmachinery.com/post/dll-hot-reloading-in-theory-and-practice/).
