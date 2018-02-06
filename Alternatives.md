@@ -5,6 +5,7 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * [Hot Reload from Unreal Engine 4](https://www.unrealengine.com/products/unreal-engine-4).
 * [Live++](http://molecular-matters.com/products_livepp.html) from [Stefan Reinalter](https://twitter.com/molecularmusing)  a generic tool for live coding of C/C++ applications has been announced for Visual studio.
 * [cr.h A Simple C Hot Reload library](https://fungos.github.io/blog/2017/11/20/cr.h-a-simple-c-hot-reload-header-only-library/) open source C implementation from [Danny Grein](https://github.com/fungos), with [code on Github](https://github.com/fungos/cr)
+* [Easy::jit](https://github.com/jmmartinez/easy-just-in-time) is a just-in-time compiler for C++ using LLVM by Juan Manuel Martinez Caamaño [jmmartinez](https://github.com/jmmartinez/) and Serge Guelton (serge_sans_paille).
 * [CToy, an interactive C99 coding environment based on TCC](https://github.com/anael-seghezzi/ctoy#ctoy).
 * CERN has a [JIT C++ compiler made using Clang/LLCM called Cling](http://root.cern.ch/drupal/content/cling).
 * Project Jupyter, a multi-language interactive computing environment now has [an interactive C++ workflow](https://blog.jupyter.org/interactive-workflows-for-c-with-jupyter-fe9b54227d92) based on Cling.
