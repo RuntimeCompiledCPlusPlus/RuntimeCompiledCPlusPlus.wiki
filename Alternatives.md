@@ -24,4 +24,5 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * [Randy Gaul](https://github.com/RandyGaul) discusses [Runtime Compiled C++ with regards to writing game engines](http://www.randygaul.net/2017/02/24/writing-a-game-engine-in-2017/), with a [working example on Github](https://github.com/RandyGaul/C-Hotloading).
 * [Tomasz Stachowiak‏](https://twitter.com/h3r2tic) discusses [how to directly load .obj files on Windows, and how to manually link DLLs at runtime](https://h3r2tic.github.io/posts/how-not-to-use-dlls/)
 * [Niklas Gray](https://twitter.com/niklasfrykholm) discusses [how The Machinery handles hot reloading of plugin DLLs](http://ourmachinery.com/post/dll-hot-reloading-in-theory-and-practice/).
+* [Timothy Lottes](https://twitter.com/TimothyLottes) posted outlining his current [Runtime Edit Reload Continue process](https://timothylottes.github.io/20180216.html).
 * Visual Studio has Edit & Continue, but this has issues with doing much of any reasonable scope.
