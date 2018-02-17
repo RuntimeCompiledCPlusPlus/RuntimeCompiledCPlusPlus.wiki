@@ -1,13 +1,14 @@
+# Runtime Compiled C & C++ Solutions
 We believe RCC++ is a good overall standard C++ approach to runtime editing of code which is easy to use, available across a number of platforms and relatively easy to port. There are however a few alternative implementations for compiling C++ at runtime.
 
-# Commercial solutions
+## Commercial solutions
 * [Recode](http://www.indefiant.com/); a Visual Studio plugin developed by an ex-Crytek colleague.
 * [Live++](http://molecular-matters.com/products_livepp.html) from [Stefan Reinalter](https://twitter.com/molecularmusing)  a generic tool for live coding of C/C++ applications has been announced for Visual studio.
 * [Hot Reload from Unreal Engine 4](https://www.unrealengine.com/products/unreal-engine-4).
 * The [JUCE](https://www.juce.com/) C++ cross-platform framework has a project management tool called [The Projucer](https://www.juce.com/features) which has an Instant Compilation Environment engine (the ICE engine).
 * Visual Studio has Edit & Continue, but this has issues with doing much of any reasonable scope.
 
-# Open Source Libraries
+## Open Source Libraries
 * RCC++ (you're here).
 * [cr.h A Simple C Hot Reload library](https://fungos.github.io/blog/2017/11/20/cr.h-a-simple-c-hot-reload-header-only-library/) open source C implementation from [Danny Grein](https://github.com/fungos), with [code on Github](https://github.com/fungos/cr)
 * There's a plugin for Visual Studio called [Alcantarea](http://alcantarea-cpp.com/), now [open source on Github](https://github.com/i-saint/Alcantarea).
@@ -19,7 +20,7 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * CERN has a [JIT C++ compiler made using Clang/LLCM called Cling](http://root.cern.ch/drupal/content/cling).
 * Project Jupyter, a multi-language interactive computing environment now has [an interactive C++ workflow](https://blog.jupyter.org/interactive-workflows-for-c-with-jupyter-fe9b54227d92) based on Cling.
 
-# Blog posts
+## Blog posts
 * Don Williamson mentions that Splinter Cell had live editing of C++ code in this article on [reflection](http://altdevblog.com/2012/01/03/reflection-in-c-part-2-the-simple-implementation-of-splinter-cell/).
 * the [Bitsquid engine](http://www.bitsquid.se/) has hot reloading of game dlls.
 * The Molecular Engine has implemented a [similar system](http://molecularmusings.wordpress.com/2013/08/27/using-runtime-compiled-c-code-as-a-scripting-language/).
@@ -31,6 +32,6 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * [Niklas Gray](https://twitter.com/niklasfrykholm) discusses [how The Machinery handles hot reloading of plugin DLLs](http://ourmachinery.com/post/dll-hot-reloading-in-theory-and-practice/).
 * [Timothy Lottes](https://twitter.com/TimothyLottes) posted outlining his current [Runtime Edit Reload Continue process](https://timothylottes.github.io/20180216.html).
 
-# Other
-* [Easy::jit](https://github.com/jmmartinez/easy-just-in-time) is a just-in-time compiler for C++ using LLVM by Juan Manuel Martinez Caamaño [jmmartinez](https://github.com/jmmartinez/) and Serge Guelton (serge_sans_paille).
+## Other
+* [Easy::jit](https://github.com/jmmartinez/easy-just-in-time) is a just-in-time compiler for C++ using LLVM by Juan Manuel Martinez Caamaño [jmmartinez](https://github.com/jmmartinez/) and Serge Guelton (serge_sans_paille). This doesn't allow full source changes, only the ability to compile in parameters to functions.
 
