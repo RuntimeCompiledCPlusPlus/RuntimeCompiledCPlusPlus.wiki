@@ -1,4 +1,5 @@
-##Project Setup
+## Project Setup
+
 To integrate to your own codebase, you will need to include the following projects:
 
 * RuntimeCompiler
@@ -12,7 +13,7 @@ We have found that on gcc under Linux the path embedded in code is relative to t
 
 With Visual Studio compiler make sure to compile with "/FC" option in order to get full filenames.
 
-##Basic code infrastructure
+## Basic code infrastructure
 
 For a basic integration which doesn't include passing interfaces to your engine through a systems table, and also lacks support for error handling via runtime exceptions, see the ConsoleExample. The SimpleTest shows a more complete integration to a simple game engine.
 
@@ -22,7 +23,7 @@ The main steps in your code required are:
 * Regularly call RuntimeObjectSystem::GetFileChangeNotifier()->Update(dt), where dt is the time difference since it was last called.
 * Regularly check if a compile has been completed via RuntimeObjectSystem::GetIsCompiledComplete() and load the module if desired through RuntimeObjectSystem::LoadCompiledModule()
 
-##Interfacing to other code
+## Interfacing to other code
 
 Three basic methods exist to interface to other code (other than using headers).
 
