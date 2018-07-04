@@ -20,6 +20,7 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * CERN has a [JIT C++ compiler made using Clang/LLCM called Cling](http://root.cern.ch/drupal/content/cling).
 * Project Jupyter, a multi-language interactive computing environment now has [an interactive C++ workflow](https://blog.jupyter.org/interactive-workflows-for-c-with-jupyter-fe9b54227d92) based on Cling.
 * [Read-Compile-Run-Loop](https://github.com/onqtam/rcrl) - tiny and powerful interactive C++ compiler (REPL)
+* [Qt Interactive Coding](https://github.com/martinky/qt-interactive-coding) - a simple cross-platform library to automate the process of compilation and execution of C++ code from within a running Qt application from @martinky
 
 ## Blog posts
 * Don Williamson mentions that Splinter Cell had live editing of C++ code in this article on [reflection](http://altdevblog.com/2012/01/03/reflection-in-c-part-2-the-simple-implementation-of-splinter-cell/).
