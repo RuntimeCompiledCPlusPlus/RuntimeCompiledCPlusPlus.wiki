@@ -23,6 +23,7 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * [Read-Compile-Run-Loop](https://github.com/onqtam/rcrl) - tiny and powerful interactive C++ compiler (REPL)
 * [Qt Interactive Coding](https://github.com/martinky/qt-interactive-coding) - a simple cross-platform library to automate the process of compilation and execution of C++ code from within a running Qt application from @martinky
 * [Interactive C](https://github.com/procedural/c_interactive) a simple interactive programming example in C.
+* [jet-live](https://github.com/ddovod/jet-live) - c++ hot code reload for linux, macos implementation is on the go
 
 ## Blog posts
 * Don Williamson mentions that Splinter Cell had live editing of C++ code in this article on [reflection](http://altdevblog.com/2012/01/03/reflection-in-c-part-2-the-simple-implementation-of-splinter-cell/).
