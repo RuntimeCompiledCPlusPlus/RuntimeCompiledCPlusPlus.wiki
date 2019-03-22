@@ -6,6 +6,7 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * [Live++](http://molecular-matters.com/products_livepp.html) from [Stefan Reinalter](https://twitter.com/molecularmusing)  a generic tool for live coding of C/C++ applications is available, currently supporting the MSVC toolchain and the lld linker. Live++ ships with UE 4.22 and is free for all UE4 developers.
 * [Hot Reload from Unreal Engine 4](https://www.unrealengine.com/products/unreal-engine-4). 
 * The [JUCE](https://www.juce.com/) C++ cross-platform framework has a project management tool called [The Projucer](https://www.juce.com/features) which has an Instant Compilation Environment engine (the ICE engine).
+* [C++ Hot Reload](http://www.hotreload.tech/) advertises a real time multi-platform tool for PC/Mac, iOS, Android, embedded devices and consoles.
 * Visual Studio has Edit & Continue, but this has issues with doing much of any reasonable scope.
 
 ## Open Source Libraries
