@@ -27,7 +27,7 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * [jet-live](https://github.com/ddovod/jet-live) - c++ hot code reload for linux and macos
 
 ## Blog posts
-* Don Williamson mentions that Splinter Cell had live editing of C++ code in this article on [reflection](http://altdevblog.com/2012/01/03/reflection-in-c-part-2-the-simple-implementation-of-splinter-cell/).
+* Don Williamson mentions that Splinter Cell had live editing of C++ code in this article on [reflection](http://donw.io/post/reflection-cpp-2/).
 * the [Bitsquid engine](http://www.bitsquid.se/) has hot reloading of game dlls.
 * The Molecular Engine has implemented a [similar system](http://molecularmusings.wordpress.com/2013/08/27/using-runtime-compiled-c-code-as-a-scripting-language/).
 * Casey Muratori's Handmade Hero's project shows a simple and powerful method for runtime compilation of C code (which should also work with C++) https://www.youtube.com/watch?v=xrUSrVvB21c.
