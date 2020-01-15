@@ -1,6 +1,6 @@
 Runtime-Compiled C++ (RCC++) enables you to reliably make major changes to your C++ code at runtime and see the results immediately. The technique is aimed at games development but can also be useful in any industry where turnaround times are a bottleneck.  
 
-For more information, see our [blog](http://runtimecompiledcplusplus.blogspot.com/) and visit the [RCC++ discussion group](http://groups.google.com/group/runtimecompiledcplusplus).
+For more information, see our [new blog](https://www.enkisoftware.com/devlog-rcc++), the [old blog](http://runtimecompiledcplusplus.blogspot.com/) and visit the [RCC++ discussion group](http://groups.google.com/group/runtimecompiledcplusplus).
 
 _Note: we're currently in progress with adding documentation, during which time there may be some missing links and/or temporary inconsistencies in the docs_
 
