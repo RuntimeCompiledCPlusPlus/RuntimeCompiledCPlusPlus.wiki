@@ -26,6 +26,6 @@ _Note: we're currently in progress with adding documentation, during which time 
 * [[Source Code location discovery]]
 * [[Setting Additional Compile and Link Options]]
 * [[Using ProjectIds and Projects]]
-* [[Undo & Redo via the Object Constructor History]]
+* [[Undo and Redo via the Object Constructor History]]
 * [[Controlling Optimization Levels]]
 * [[Specifying the Compiler]]
