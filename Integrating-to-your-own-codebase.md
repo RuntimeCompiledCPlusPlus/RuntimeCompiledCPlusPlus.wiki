@@ -1,3 +1,7 @@
+The [Runtime Compiled C++ Dear ImGui and DirectX11 Tutorial](https://www.enkisoftware.com/devlogpost-20200202-1-Runtime-Compiled-C++-Dear-ImGui-and-DirectX11-Tutorial) showcases how to convert a Windows Dear ImGui example to using RCC++. Most of the code changes, with the exception of Visual Studio project setup, are applicable to cross platform / non windows projects.
+
+![Short teaser of Runtime Compiled C++ Dear ImGui and DirectX11 Example](https://github.com/dougbinks/images/blob/master/RCCpp_DX11_Example_ShortTeaser.gif)
+
 ## Project Setup
 
 To integrate to your own codebase, you will need to include the following projects:
