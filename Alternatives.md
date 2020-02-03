@@ -13,7 +13,7 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * RCC++ (you're here).
 * [blink - A tool which allows you to edit source code of any C++ project live at runtime](https://github.com/crosire/blink) BSD- 2-clause licensed from [Patrick Mours](https://github.com/crosire)
 * [cr.h A Simple C Hot Reload library](https://fungos.github.io/blog/2017/11/20/cr.h-a-simple-c-hot-reload-header-only-library/) open source C implementation from [Danny Grein](https://github.com/fungos), with [code on Github](https://github.com/fungos/cr)
-* There's a plugin for Visual Studio called [Alcantarea](http://alcantarea-cpp.com/), now [open source on Github](https://github.com/i-saint/Alcantarea).
+* There's a plugin for Visual Studio called [Alcantarea](http://primitive-games.jp/alcantarea/), now [open source on Github](https://github.com/i-saint/Alcantarea).
 * The author of Alcantarea, @i-saint, has an open source dynamic patcher for Runtime C++ editing https://github.com/i-saint/DynamicPatcher
 * [An RCC++ implementation has been added to the Urho3D](http://urho3d.prophpbb.com/topic308.html) permissively licensed game engine on the [RCCpp branch](https://github.com/pamarcos/Urho3D/tree/RCCpp).
 * [Runtime Compiled C++ in Maya tutorial and code](https://sonictk.github.io/maya_hot_reload_example_public/) from [Siew Yi Liang](https://twitter.com/ylsiew) shows how to develop a live C++ coding Maya plugin.
