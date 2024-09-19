@@ -35,9 +35,9 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * Chris Wellons has been blogged about both [using libraries for hotloading of C on Linux](http://nullprogram.com/blog/2014/12/23/), [code on Github](https://github.com/skeeto/interactive-c-demo) and [hotpatching C functions](http://nullprogram.com/blog/2016/03/31/).
 * Michael Chourdakis wrote and article on Code Project about [HotPatching](https://www.codeproject.com/Articles/1043089/HotPatching-VERY-Deep-Inside).
 * [Randy Gaul](https://github.com/RandyGaul) discusses [Runtime Compiled C++ with regards to writing game engines](http://www.randygaul.net/2017/02/24/writing-a-game-engine-in-2017/), with a [working example on Github](https://github.com/RandyGaul/C-Hotloading).
-* [Tomasz Stachowiak‏](https://twitter.com/h3r2tic) discusses [how to directly load .obj files on Windows, and how to manually link DLLs at runtime](https://h3r2tic.github.io/posts/how-not-to-use-dlls/)
+* [Tomasz Stachowiak‏](https://twitter.com/h3r2tic) discusses [how to directly load .obj files on Windows, and how to manually link DLLs at runtime](https://h3.gd/how-not-to-use-dlls/)
 * [Niklas Gray](https://twitter.com/niklasfrykholm) discusses [how The Machinery handles hot reloading of plugin DLLs](http://ourmachinery.com/post/dll-hot-reloading-in-theory-and-practice/).
-* [Timothy Lottes](https://twitter.com/TimothyLottes) posted outlining his current [Runtime Edit Reload Continue process](https://timothylottes.github.io/20180216.html).
+* [Timothy Lottes](https://twitter.com/TimothyLottes) posted outlining his current [Runtime Edit Reload Continue process](https://timothylottes.github.io/20180216.html) *link broken*.
 * [Tim Gfrerer](https://twitter.com/tgfrerer) author of [Project Island](https://github.com/tgfrerer/island) experimental Vulkan renderer/proto-engine with hot reloading wrote about [Callbacks and Hot-Reloading: Must JMP through extra hoops].(https://poniesandlight.co.uk/reflect/callbacks_and_hot_reloading/) 
 
 ## Other
