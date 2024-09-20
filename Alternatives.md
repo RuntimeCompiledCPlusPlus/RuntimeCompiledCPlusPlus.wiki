@@ -2,12 +2,12 @@
 We believe RCC++ is a good overall standard C++ approach to runtime editing of code which is easy to use, available across a number of platforms and relatively easy to port. There are however a few alternative implementations for compiling C++ at runtime.
 
 ## Commercial solutions
-* [Recode](http://www.indefiant.com/); a Visual Studio plugin developed by an ex-Crytek colleague.
-* [Live++](https://liveplusplus.tech/) from [Stefan Reinalter](https://twitter.com/molecularmusing)  a generic tool for live coding of C/C++ applications is available, currently supporting the MSVC toolchain and the lld linker. Live++ ships with UE 4.22 and is free for all UE4 developers.
+* [Live++](https://liveplusplus.tech/) from [Stefan Reinalter](https://twitter.com/molecularmusing)  a generic tool for live coding of C/C++ applications is available, Live++ supports MSVC, Clang, LLD, Windows, Xbox Series X|S and PlayStation 5. Live++ ships with UE 4.22 and is free for all UE4 developers.
 * [Hot Reload from Unreal Engine 4](https://www.unrealengine.com/products/unreal-engine-4). 
 * The [JUCE](https://www.juce.com/) C++ cross-platform framework has a project management tool called [The Projucer](https://www.juce.com/features) which has an Instant Compilation Environment engine (the ICE engine).
 * [C++ Hot Reload](http://www.hotreload.tech/) advertises a real time multi-platform tool for PC/Mac, iOS, Android, embedded devices and consoles.
 * Visual Studio has Edit & Continue, but this has issues with doing much of any reasonable scope.
+* [Recode](http://www.indefiant.com/); a Visual Studio plugin developed by an ex-Crytek colleague. No longer in development.
 
 ## Open Source Libraries
 * RCC++ (you're here).
