@@ -40,6 +40,7 @@ We believe RCC++ is a good overall standard C++ approach to runtime editing of c
 * [Niklas Gray](https://twitter.com/niklasfrykholm) discusses [how The Machinery handles hot reloading of plugin DLLs](http://ourmachinery.com/post/dll-hot-reloading-in-theory-and-practice/).
 * [Timothy Lottes](https://twitter.com/TimothyLottes) posted outlining his current [Runtime Edit Reload Continue process](https://timothylottes.github.io/20180216.html) *link broken*.
 * [Tim Gfrerer](https://twitter.com/tgfrerer) author of [Project Island](https://github.com/tgfrerer/island) experimental Vulkan renderer/proto-engine with hot reloading wrote about [Callbacks and Hot-Reloading: Must JMP through extra hoops](https://poniesandlight.co.uk/reflect/callbacks_and_hot_reloading/).
+* [RCC++ Blog on Enkisoftware](https://www.enkisoftware.com/devlog-rcc++).
 
 ## Other
 * [Easy::jit](https://github.com/jmmartinez/easy-just-in-time) is a just-in-time compiler for C++ using LLVM by Juan Manuel Martinez Caamaño [jmmartinez](https://github.com/jmmartinez/) and Serge Guelton (serge_sans_paille). This doesn't allow full source changes, only the ability to compile in parameters to functions.
